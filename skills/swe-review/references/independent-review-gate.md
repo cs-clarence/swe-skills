@@ -30,8 +30,8 @@ Rank the models the harness offers as fast, mid or strong, using only what it li
 
 1. Finish the intended change, self-review it, and run the relevant checks before requesting review.
 2. Identify the exact revision under review: a commit SHA, or a captured diff including relevant untracked files if the work is uncommitted. Record the scope and risk tier.
-3. Choose reviewers other than the author, with fresh context and read-only access. Give them the task or approved plan, acceptance criteria, the revision and scope, relevant guidelines, and check results and omissions. Do not give them only the author's summary; they must inspect the actual change.
-4. Brief them adversarially: assume the change is wrong and try to prove it. Ask them to check the change against a reference where one exists (the spec, the old behavior, the approved plan, or the guidelines) and to name each file and line they relied on.
+3. Choose reviewers other than the author, with fresh context and read-only access. Give them the task or approved plan, acceptance criteria, the revision and scope, relevant guidelines, the repo's documented patterns (`docs/patterns/` or its Patterns section), and check results and omissions. Do not give them only the author's summary; they must inspect the actual change.
+4. Brief them adversarially: assume the change is wrong and try to prove it. Ask them to check the change against a reference where one exists (the spec, the old behavior, the approved plan, the guidelines, or the documented patterns) and to name each file and line they relied on.
 5. Give reviewers the rejection rules that apply, plus these defaults:
    - Reject stubs, placeholders, `TODO`s, and code that was made to compile or pass by removing or bypassing the behavior.
    - Reject skipped, deleted, weakened, or conditionally disabled tests, and assertions that cannot fail.
