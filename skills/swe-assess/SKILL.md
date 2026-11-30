@@ -11,7 +11,8 @@ Uses `docs/guidelines` from swe-docs (<https://github.com/cs-clarence/swe-docs>)
 2. Answer the four questions: how much changes, how much is unknown, how hard it is to undo, how many people and how much time. If unknowns dominate, run a short, bounded experiment on the riskiest one, then assess again.
 3. Pick the lightest kind that fits. When unsure between two kinds or tiers, take the larger or higher.
 4. State the assessment with the same points every time: kind, risk tier, answers to the four questions, main unknowns, execution shape, checks, next step, and what would move the work up a kind.
-5. Take the shape, checks and next step from the table. The kind sets the shape and the tier sets the rigor.
+5. When the assessment names an approach or shows a code snippet, follow the repo's documented patterns in `docs/patterns/` (or the Patterns section of its contributor docs), and say when it departs from one and why. Do not infer a pattern from a single occurrence.
+6. Take the shape, checks and next step from the table. The kind sets the shape and the tier sets the rigor.
 
 | Kind | Execution shape | Checks | Next |
 | --- | --- | --- | --- |
